@@ -1,0 +1,14 @@
+name: Bug report
+description: Report a reproducible local interaction
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Browser, viewport, and reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed position or capture state
